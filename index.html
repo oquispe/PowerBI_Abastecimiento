@@ -156,6 +156,12 @@ footer{
 
   <button class="menu-btn"
     onclick="cargarReporte(urls.avios,this)">Gestión Almacén de Avíos</button>
+
+  <button class="menu-btn"
+    onclick="cargarReporte(urls.mantenimientoImpacto,this)">Mantenimiento · Impacto</button>
+
+  <button class="menu-btn"
+    onclick="cargarReporte(urls.mantenimientoSeguimiento,this)">Mantenimiento · Seguimiento de Actividades</button>
 </div>
 
 <!-- CONTENT -->
@@ -190,7 +196,9 @@ const urls = {
   lavanderia:"https://app.powerbi.com/view?r=eyJrIjoiZjE5ZTE4OGYtNzVhNC00ZGUyLWEyZWEtMTMxYjc4ZTQxM2ZlIiwidCI6IjU0NmM0MjUzLTY3NTQtNGYwNC05OWRiLTY5MWMyMDQ2YjJlYyIsImMiOjR9",
   corte:"https://app.powerbi.com/view?r=eyJrIjoiOThkNjMwOTYtNWYxOS00NjczLWFkZTgtYTg0ZTExNzhiN2NkIiwidCI6IjU0NmM0MjUzLTY3NTQtNGYwNC05OWRiLTY5MWMyMDQ2YjJlYyIsImMiOjR9",
   tela:"https://app.powerbi.com/view?r=eyJrIjoiZGMxZTBmZmItYzg4Yy00NDYzLWFhOWItZWE2ODJiNzM4OTM4IiwidCI6IjU0NmM0MjUzLTY3NTQtNGYwNC05OWRiLTY5MWMyMDQ2YjJlYyIsImMiOjR9",
-  avios:"https://app.powerbi.com/view?r=eyJrIjoiMDQyMGQ3YjQtYTczNC00OTA1LWIyZGYtNTc1ZjczNDlmMDNhIiwidCI6IjU0NmM0MjUzLTY3NTQtNGYwNC05OWRiLTY5MWMyMDQ2YjJlYyIsImMiOjR9"
+  avios:"https://app.powerbi.com/view?r=eyJrIjoiMDQyMGQ3YjQtYTczNC00OTA1LWIyZGYtNTc1ZjczNDlmMDNhIiwidCI6IjU0NmM0MjUzLTY3NTQtNGYwNC05OWRiLTY5MWMyMDQ2YjJlYyIsImMiOjR9",
+  mantenimientoImpacto:"https://app.powerbi.com/view?r=eyJrIjoiNjMzMjhkMTItMGMwMi00ZTE3LTk2MGItNzgwMzU1MmNiM2UyIiwidCI6IjU0NmM0MjUzLTY3NTQtNGYwNC05OWRiLTY5MWMyMDQ2YjJlYyIsImMiOjR9",
+  mantenimientoSeguimiento:"https://app.powerbi.com/view?r=eyJrIjoiNmI2Yjg2OWEtM2I5NS00YjA5LWI5YzctM2VhMzQxMjNiY2IyIiwidCI6IjU0NmM0MjUzLTY3NTQtNGYwNC05OWRiLTY5MWMyMDQ2YjJlYyIsImMiOjR9"
 };
 
 let activo = "A";
